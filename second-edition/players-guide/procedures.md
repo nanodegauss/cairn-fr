@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Procedures
-parent: Player's Guide
+parent: Guide du joueur
 grand_parent: Second Edition
 ---
 

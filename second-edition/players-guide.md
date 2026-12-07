@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Player's Guide
+title: Guide du joueur
 parent: Second Edition
 has_children: true
 nav_order: 1
 ---
 
-# Player's Guide
+# Guide du joueur
 
-Cairn is an adventure game about exploring a dark and mysterious Wood filled with strange folk, hidden treasure, and unspeakable monstrosities. Character generation is quick and random, adventures are tense and reward careful exploration, and combat is frantic and deadly.
+Cairn est un jeu d'aventure où l'on explore un Bois sombre et mystérieux, peuplé d'habitants étranges, de trésors cachés et de monstruosités indicibles. La création de personnage est rapide et aléatoire, les aventures sont tendues et récompensent l'exploration prudente, et les combats sont frénétiques et mortels.
