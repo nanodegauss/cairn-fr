@@ -2,7 +2,8 @@ title: Cairn
 lang: en-US
 permalink: pretty
 theme: just-the-docs
-url: https://cairnrpg.com
+url: https://nanodegauss.github.io
+baseurl: /cairn-fr
 logo: "/img/logo.svg"
 color_scheme: cairn
 encoding: UTF-8
