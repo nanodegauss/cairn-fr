@@ -82,13 +82,13 @@ Source des termes : `second-edition/players-guide/` (commit `6cec052`).
 | Inventory | Inventaire | | |
 | slot | emplacement | case | **Validé J** (2026-12-07). Comme la VF V1. |
 | bulky | encombrant | volumineux | **Validé J** (2026-12-07). Occupe deux emplacements. |
-| petty | négligeable **(?)** | léger, menu | Objet qui n'occupe pas d'emplacement. |
+| petty | léger | négligeable, menu | **Validé J** (2026-12-07). Objet qui n'occupe pas d'emplacement. |
 | Gold Pieces (gp) | pièces d'or (po) | | VF V1. |
 | Rations | Rations | | |
-| Marketplace | Marché | Échoppes | |
+| Marketplace | Échoppes | Marché | **Validé J** (2026-12-07). |
 | Upkeep & Recovery | Entretien et récupération | | |
 | Gear | Équipement | Matériel | |
-| Growth | Évolution | Progression | VF V1 (principe « Évolution »). |
+| Growth | Progression | Évolution (VF V1), Croissance | **Validé J** (2026-12-07). |
 | Healing & Recovery | Guérison et récupération | Soins et récupération | VF V1 : « Guérison ». |
 
 ## Procédures et exploration
@@ -103,10 +103,10 @@ Source des termes : `second-edition/players-guide/` (commit `6cec052`).
 | Panic | Panique | | |
 | Light | Lumière | | |
 | Doors / Traps | Portes / Pièges | | |
-| Wilderness | Nature sauvage **(?)** | Contrées sauvages, Étendues sauvages, Terres sauvages | |
+| Wilderness | Contrées sauvages **(?)** | Nature sauvage, Étendues sauvages, Terres sauvages | Choix provisoire de J, à confirmer : « un peu trop onirique ». |
 | Watch | veille **(?)** | quart, tiers | Unité de temps : un tiers de journée, soit 8 heures (trois veilles par jour : matin, après-midi, nuit ; `procedures.md`, § Watches). « Quart » se lirait comme un quart de journée, d'où ma préférence pour « veille », au sens des veilles de la nuit. |
 | Points | points | lieux | Au sens pointcrawl : lieux reliés par des chemins. |
-| pointcrawl | exploration par points **(?)** | pointcrawl (non traduit) | Terme de jargon OSR, souvent laissé en anglais. |
+| pointcrawl | pointcrawl (non traduit) | exploration par points | **Validé J** (2026-12-07). Laissé en anglais pour le moment. |
 | Path / Path Difficulty | Chemin / Difficulté du chemin | Sentier | |
 | Terrain Difficulty | Difficulté du terrain | | |
 | Penalty | Pénalité | Malus | |
