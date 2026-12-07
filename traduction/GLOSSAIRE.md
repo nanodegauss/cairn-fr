@@ -1,24 +1,24 @@
 # Glossaire anglais → français
 
-Statut : **proposition**, à valider par J. Une fois validé, ce fichier fait foi : toute traduction l'applique, et tout changement de terme passe par une PR qui modifie ce fichier puis remplace le terme partout.
+Statut : **en cours de validation**. Les lignes marquées « Validé J » sont tranchées ; les autres restent des propositions. Une fois validé, ce fichier fait foi : toute traduction l'applique, et tout changement de terme passe par une PR qui modifie ce fichier puis remplace le terme partout.
 
 Colonnes : terme anglais tel qu'il apparaît dans le texte source ; proposition ; alternatives ; note. Les termes marqués **(?)** sont ceux où j'hésite vraiment.
 
 Source des termes : `second-edition/players-guide/` (commit `6cec052`).
 
-**Alignement sur la VF de la 1re édition.** Les termes déjà traduits dans la VF V1 (site fr.cairnrpg.com, dépôt [lecrapal/lecrapal.github.io](https://github.com/lecrapal/lecrapal.github.io), fichier `cairn-srd.md`, « Document de référence du système Cairn (v.1.0) », dernier commit le 9 mai 2024, texte sous CC-BY-SA 4.0) sont repris par défaut, signalés « VF V1 » dans la note. Mes propositions initiales restent en alternatives quand elles différaient. Les termes propres à la V2 (procédures d'exploration, intermède, objets _petty_…) n'existent pas dans la VF V1 : ils restent des propositions.
+**Alignement sur la VF de la 1re édition.** Les termes déjà traduits dans la VF V1 (site fr.cairnrpg.com, dépôt [lecrapal/lecrapal.github.io](https://github.com/lecrapal/lecrapal.github.io), fichier `cairn-srd.md`, « Document de référence du système Cairn (v.1.0) », dernier commit le 9 mai 2024, texte sous CC-BY-SA 4.0) ont été repris par défaut, signalés « VF V1 ». Après relecture, J a parfois préféré une autre traduction : la VF V1 figure alors en alternative. Les termes propres à la V2 (procédures d'exploration, intermède, objets _petty_…) n'existent pas dans la VF V1 : ils restent des propositions.
 
 ## Rôles et méta
 
 | Anglais | Proposition | Alternatives | Note |
 |---|---|---|---|
 | Warden | Gardien | Garde, Veilleur | VF V1. Féminin « Gardienne » selon DECISIONS.md, point 2. |
-| Player's Guide | Guide du joueur | Guide des joueurs, Livre du joueur | Dépend du choix d'écriture inclusive. |
+| Player's Guide | Guide du joueur | Guide des joueurs, Livre du joueur | **Validé J** (2026-12-07). |
 | Warden's Guide | Guide du Gardien | | |
 | PC (player character) | PJ (personnage joueur) | | Usage établi en français. |
 | NPC | PNJ | | Usage établi. |
-| party | groupe | compagnie | |
-| Fiction First | Fiction avant tout | La fiction d'abord | VF V1. |
+| party | groupe | compagnie | **Validé J** (2026-12-07). |
+| Fiction First | Priorité à la fiction | Fiction avant tout (VF V1) | **Validé J** (2026-12-07). |
 | Classless | Pas de classe | Sans classes | VF V1. |
 | Principles | Principes | | |
 
@@ -26,15 +26,15 @@ Source des termes : `second-edition/players-guide/` (commit `6cec052`).
 
 | Anglais | Proposition | Alternatives | Note |
 |---|---|---|---|
-| Attributes | Caractéristiques | Attributs | VF V1. |
+| Attributes | Caractéristiques | Attributs | **Validé J** (2026-12-07). Comme la VF V1. |
 | Strength (STR) | Force (FOR) | | |
 | Dexterity (DEX) | Dextérité (DEX) | | |
 | Willpower (WIL) | Volonté (VOL) | | |
 | save | sauvegarde | jet de sauvegarde, test | VF V1 : « sauvegarde de FOR », « sauvegarde contre les dégâts critiques ». |
 | roll under | faire un résultat inférieur ou égal | | Formulation, pas un terme fixe. |
-| Hit Protection (HP) | Protection des coups (PC) | Points de protection (PP) ; PV | VF V1. Évite « PV », trompeur (HP n'est pas la santé). Inconvénient : « PC » ressemble à l'anglais « PC » (personnage joueur), mais le texte français dit toujours « PJ ». |
-| max HP | PC maximum | | VF V1. |
-| Die of Fate | Dé de destin | Dé du destin | VF V1. |
+| Hit Protection (HP) | HP (non traduit, provisoire) | Protection des coups / PC (VF V1) ; PV | **Validé J** (2026-12-07). « HP » est établi en JDR. Le terme développé reste à choisir pour la première occurrence, par exemple « Hit Protection (HP), la protection contre les coups ». |
+| max HP | HP maximum | | Suit le choix ci-dessus. |
+| Die of Fate | Dé du destin | Dé de destin (VF V1) | **Validé J** (2026-12-07). |
 | Reactions | Réactions | | VF V1. Table : Hostile, Méfiant, Curieux, Gentil, Serviable. |
 | Morale | Moral | | VF V1. |
 
@@ -42,30 +42,30 @@ Source des termes : `second-edition/players-guide/` (commit `6cec052`).
 
 | Anglais | Proposition | Alternatives | Note |
 |---|---|---|---|
-| Round | round | manche, passe d'armes | VF V1 : « round » et « tour ». |
+| Round | round | manche, passe d'armes | **Validé J** (2026-12-07). « Turn » se traduit « tour ». |
 | turn | tour | | Tour d'un camp en combat ; « tour » aussi comme unité de temps en donjon. |
 | action | action | | |
 | Attacking & Damage | Attaque et dégâts | | |
 | damage die | dé de dégâts | | |
 | Armor | Armure | | Valeur chiffrée : « 1 Armure ». |
-| Impaired | atténuée (attaque atténuée) | affaiblie, diminuée | VF V1. Attaque réduite à d4. |
+| Impaired | réduite (attaque réduite) | atténuée (VF V1), affaiblie | **Validé J** (2026-12-07). Attaque ramenée à d4. Attaques contre un détachement : « réduites ». |
 | Enhanced | renforcée (attaque renforcée) ; améliorer (un sort) | | VF V1 : « renforcée » pour l'attaque, « améliorer » pour un sort. Je propose d'unifier sur « renforcer » puisque l'anglais emploie le même mot ; à trancher. |
-| Blast | explosif (dégâts explosifs) | zone | VF V1. |
+| Blast | zone (attaque de zone, dégâts de zone) | explosif (VF V1) | **Validé J** (2026-12-07). Touche toutes les cibles de la zone, alliés compris. |
 | Critical Damage | Dégâts critiques | Blessure grave | VF V1. |
 | Attribute Loss | Perte de points de caractéristique | Perte de caractéristique | VF V1. |
-| Deprived | épuisé **(?)** | privé, en manque | VF V1 (« Epuisement & Fatigue », « un PJ épuisé »). Risque de confusion avec « Fatigue », qui est un autre mécanisme ; à trancher. |
+| Deprived | démuni | épuisé (VF V1), privé, en manque | **Validé J** (2026-12-07). Évite la confusion avec la Fatigue. |
 | Fatigue | Fatigue | | Occupe un emplacement. |
 | Detachment | Détachement | Troupe | VF V1. |
-| Retreat | Retraite | Fuite | VF V1. |
+| Retreat | Fuite | Retraite (VF V1) | **Validé J** (2026-12-07). |
 | Ranged Attacks | Attaques à distance | | |
-| Scars | Cicatrices | Séquelles | VF V1. Entrées de la table en VF V1 : Cicatrice durable, Coup sec, Malmené, Membre cassé, Malade, Réorienter une blessure à la tête, Paralysé, Assourdi, Rafraîchir la mémoire, Estropié, Blessure mortelle, Condamné. À reprendre au lot 2, sauf « Paralysé » (Hamstrung), qui se confond avec l'état de DEX 0 : je proposerai « Jarret tranché ». |
-| Hirelings | Mercenaires | Suivants, Engagés | VF V1. Réserve : la table V2 inclut porteurs, guides, etc., pas seulement des combattants. |
+| Scars | Cicatrices (blessure physique) / Séquelles (atteinte psychologique) **(?)** | | **Validé J** (2026-12-07). sur le principe. Point ouvert : la table anglaise est unique et mêle les deux (ex. Rattling Blow, Re-brained). Je propose de l'intituler « Cicatrices et séquelles » et de nommer chaque entrée selon sa nature ; à confirmer au lot 2. |
+| Hirelings | Recrues **(?)** | Mercenaires (VF V1), Suivants, Engagés | Proposé par J avec un point d'interrogation : à confirmer. Avantage : couvre porteurs et guides, pas seulement des combattants. |
 
 ## Magie
 
 | Anglais | Proposition | Alternatives | Note |
 |---|---|---|---|
-| Spellbook | Livre de sorts | Grimoire | VF V1. |
+| Spellbook | Grimoire | Livre de sorts (VF V1) | **Validé J** (2026-12-07). Un grimoire = un seul sort. |
 | Casting Spells | Lancer un sort | | |
 | Scroll | Parchemin | Rouleau | VF V1. |
 | Relic | Relique | | VF V1. |
@@ -75,13 +75,13 @@ Source des termes : `second-edition/players-guide/` (commit `6cec052`).
 
 | Anglais | Proposition | Alternatives | Note |
 |---|---|---|---|
-| Background | Historique | Origine, Parcours | VF V1. En V1 c'est une simple table ; en V2 ce sont 20 historiques détaillés aux noms propres (Aurifex, Hexenbane…) : traduction des noms à décider plus tard. |
+| Background | Origine | Historique (VF V1), Parcours | **Validé J** (2026-12-07). Noms des 20 origines (Aurifex, Hexenbane…) : à décider plus tard. |
 | Character Traits | Traits de caractère | Traits de personnage | VF V1. Sous-tables identiques à la VF V1 : Physique, Peau, Cheveux, Visage, Élocution, Vêtements, Vertu, Vice. |
-| Bonds | Liens | Attaches | |
-| Omens | Présages | Augures | |
+| Bonds | Attaches | Liens | **Validé J** (2026-12-07). Conséquence : « Strengthening Ties » (action d'intermède) devient « Renforcer les attaches » si l'on veut garder l'écho ; à confirmer. |
+| Omens | Présages | Augures | **Validé J** (2026-12-07). |
 | Inventory | Inventaire | | |
-| slot | emplacement | case | VF V1. |
-| bulky | encombrant | volumineux | VF V1. Occupe deux emplacements. |
+| slot | emplacement | case | **Validé J** (2026-12-07). Comme la VF V1. |
+| bulky | encombrant | volumineux | **Validé J** (2026-12-07). Occupe deux emplacements. |
 | petty | négligeable **(?)** | léger, menu | Objet qui n'occupe pas d'emplacement. |
 | Gold Pieces (gp) | pièces d'or (po) | | VF V1. |
 | Rations | Rations | | |
@@ -118,7 +118,7 @@ Source des termes : `second-edition/players-guide/` (commit `6cec052`).
 | Milestones | Jalons | Étapes | |
 | Costs | Coûts | | |
 | Downtime Actions | Actions d'intermède | | |
-| Research / Training / Strengthening Ties | Recherche / Entraînement / Renforcer les liens | | |
+| Research / Training / Strengthening Ties | Recherche / Entraînement / Renforcer les attaches | | |
 | expedition | expédition | | |
 
 ## Noms propres (non traduits)
