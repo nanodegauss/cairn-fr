@@ -104,7 +104,7 @@ Source des termes : `second-edition/players-guide/` (commit `6cec052`).
 | Light | Lumière | | |
 | Doors / Traps | Portes / Pièges | | |
 | Wilderness | Nature sauvage **(?)** | Contrées sauvages, Étendues sauvages, Terres sauvages | |
-| Watch | quart | veille | Unité de temps (un quart de journée). « Quart » évoque la marine mais le sens est exact. |
+| Watch | veille **(?)** | quart, tiers | Unité de temps : un tiers de journée, soit 8 heures (trois veilles par jour : matin, après-midi, nuit ; `procedures.md`, § Watches). « Quart » se lirait comme un quart de journée, d'où ma préférence pour « veille », au sens des veilles de la nuit. |
 | Points | points | lieux | Au sens pointcrawl : lieux reliés par des chemins. |
 | pointcrawl | exploration par points **(?)** | pointcrawl (non traduit) | Terme de jargon OSR, souvent laissé en anglais. |
 | Path / Path Difficulty | Chemin / Difficulté du chemin | Sentier | |
