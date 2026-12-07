@@ -7,7 +7,8 @@ Jekyll::Hooks.register [:pages, :documents], :post_render do |doc|
   next if base.empty? || doc.output_ext != ".html" || doc.output.nil?
 
   prefixed = %r{\A#{Regexp.escape(base)}(/|\z)}
-  doc.output = doc.output.gsub(/(\s(?:href|src|action)=["'])(\/[^"'\/][^"']*|\/)(?=["'])/) do
+  # \\? : couvre aussi le HTML sérialisé en JSON (href=\"/...\"), comme celui du générateur de personnage.
+  doc.output = doc.output.gsub(/(\s(?:href|src|action)=\\?["'])(\/[^"'\\\/][^"'\\]*|\/)(?=\\?["'])/) do
     attr, path = Regexp.last_match(1), Regexp.last_match(2)
     path.match?(prefixed) ? "#{attr}#{path}" : "#{attr}#{base}#{path}"
   end
