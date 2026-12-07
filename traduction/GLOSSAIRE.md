@@ -4,90 +4,92 @@ Statut : **proposition**, à valider par J. Une fois validé, ce fichier fait fo
 
 Colonnes : terme anglais tel qu'il apparaît dans le texte source ; proposition ; alternatives ; note. Les termes marqués **(?)** sont ceux où j'hésite vraiment.
 
-Source des termes : `second-edition/players-guide/` (commit `6cec052`). Je n'ai pas pu consulter la traduction française de la 1re édition (fr.cairnrpg.com) : si elle a fixé des usages, il peut valoir la peine de s'aligner pour ne pas dérouter les lecteurs.
+Source des termes : `second-edition/players-guide/` (commit `6cec052`).
+
+**Alignement sur la VF de la 1re édition.** Les termes déjà traduits dans la VF V1 (site fr.cairnrpg.com, dépôt [lecrapal/lecrapal.github.io](https://github.com/lecrapal/lecrapal.github.io), fichier `cairn-srd.md`, « Document de référence du système Cairn (v.1.0) », dernier commit le 9 mai 2024, texte sous CC-BY-SA 4.0) sont repris par défaut, signalés « VF V1 » dans la note. Mes propositions initiales restent en alternatives quand elles différaient. Les termes propres à la V2 (procédures d'exploration, intermède, objets _petty_…) n'existent pas dans la VF V1 : ils restent des propositions.
 
 ## Rôles et méta
 
 | Anglais | Proposition | Alternatives | Note |
 |---|---|---|---|
-| Warden | Gardien | Garde, Veilleur | Titre du MJ dans Cairn. Féminin « Gardienne » selon DECISIONS.md, point 2. |
+| Warden | Gardien | Garde, Veilleur | VF V1. Féminin « Gardienne » selon DECISIONS.md, point 2. |
 | Player's Guide | Guide du joueur | Guide des joueurs, Livre du joueur | Dépend du choix d'écriture inclusive. |
 | Warden's Guide | Guide du Gardien | | |
 | PC (player character) | PJ (personnage joueur) | | Usage établi en français. |
 | NPC | PNJ | | Usage établi. |
 | party | groupe | compagnie | |
-| Fiction First | La fiction d'abord | Priorité à la fiction | |
-| Classless | Sans classes | | |
+| Fiction First | Fiction avant tout | La fiction d'abord | VF V1. |
+| Classless | Pas de classe | Sans classes | VF V1. |
 | Principles | Principes | | |
 
 ## Caractéristiques et jets
 
 | Anglais | Proposition | Alternatives | Note |
 |---|---|---|---|
-| Attributes | Caractéristiques | Attributs | « Caractéristiques » est l'usage dominant en JDR francophone. |
+| Attributes | Caractéristiques | Attributs | VF V1. |
 | Strength (STR) | Force (FOR) | | |
 | Dexterity (DEX) | Dextérité (DEX) | | |
 | Willpower (WIL) | Volonté (VOL) | | |
-| save | sauvegarde (jet de sauvegarde) | test | « Faire une sauvegarde de FOR ». Garder « sauvegarde » seul après première occurrence. |
+| save | sauvegarde | jet de sauvegarde, test | VF V1 : « sauvegarde de FOR », « sauvegarde contre les dégâts critiques ». |
 | roll under | faire un résultat inférieur ou égal | | Formulation, pas un terme fixe. |
-| Hit Protection (HP) | Points de protection (PP) **(?)** | Protection (PR) ; PV | Cairn insiste : HP n'est pas la santé mais la capacité à éviter les blessures. « PV » serait familier mais trompeur. « PP » peut prêter à confusion avec « pièces de platine » dans d'autres jeux. |
-| max HP | PP maximum | | |
-| Die of Fate | Dé du destin | Dé du sort | |
-| Reactions | Réactions | | Table : Hostile → Hostile ; Wary → Méfiant ; Curious → Curieux ; Kind → Bienveillant ; Helpful → Serviable. |
-| Morale | Moral | | |
+| Hit Protection (HP) | Protection des coups (PC) | Points de protection (PP) ; PV | VF V1. Évite « PV », trompeur (HP n'est pas la santé). Inconvénient : « PC » ressemble à l'anglais « PC » (personnage joueur), mais le texte français dit toujours « PJ ». |
+| max HP | PC maximum | | VF V1. |
+| Die of Fate | Dé de destin | Dé du destin | VF V1. |
+| Reactions | Réactions | | VF V1. Table : Hostile, Méfiant, Curieux, Gentil, Serviable. |
+| Morale | Moral | | VF V1. |
 
 ## Combat
 
 | Anglais | Proposition | Alternatives | Note |
 |---|---|---|---|
-| Round | round **(?)** | manche, passe d'armes | « turn » existe aussi (tour d'un camp, et unité de temps en donjon) : il faut deux mots distincts. |
+| Round | round | manche, passe d'armes | VF V1 : « round » et « tour ». |
 | turn | tour | | Tour d'un camp en combat ; « tour » aussi comme unité de temps en donjon. |
 | action | action | | |
 | Attacking & Damage | Attaque et dégâts | | |
 | damage die | dé de dégâts | | |
 | Armor | Armure | | Valeur chiffrée : « 1 Armure ». |
-| Impaired | Affaiblie (attaque affaiblie) **(?)** | Diminuée, Entravée, Désavantagée | Attaque réduite à d4. « Désavantage » évoque D&D 5e, mécanique différente. |
-| Enhanced | Renforcée (attaque renforcée) | Améliorée, Avantagée | Attaque portée à d12 ; s'applique aussi aux sorts. |
-| Blast | Zone **(?)** | Souffle, Déflagration, Explosion | Qualité d'attaque touchant tous les ennemis d'une zone. |
-| Critical Damage | Dégâts critiques | Blessure grave | |
-| Attribute Loss | Perte de caractéristique | | |
-| Deprived | Privé **(?)** | En manque, Démuni, Carencé | État. « Privé » seul est elliptique en français ; « en manque » plus clair mais connoté. |
+| Impaired | atténuée (attaque atténuée) | affaiblie, diminuée | VF V1. Attaque réduite à d4. |
+| Enhanced | renforcée (attaque renforcée) ; améliorer (un sort) | | VF V1 : « renforcée » pour l'attaque, « améliorer » pour un sort. Je propose d'unifier sur « renforcer » puisque l'anglais emploie le même mot ; à trancher. |
+| Blast | explosif (dégâts explosifs) | zone | VF V1. |
+| Critical Damage | Dégâts critiques | Blessure grave | VF V1. |
+| Attribute Loss | Perte de points de caractéristique | Perte de caractéristique | VF V1. |
+| Deprived | épuisé **(?)** | privé, en manque | VF V1 (« Epuisement & Fatigue », « un PJ épuisé »). Risque de confusion avec « Fatigue », qui est un autre mécanisme ; à trancher. |
 | Fatigue | Fatigue | | Occupe un emplacement. |
-| Detachment | Détachement | Troupe | |
-| Retreat | Retraite | Fuite | |
+| Detachment | Détachement | Troupe | VF V1. |
+| Retreat | Retraite | Fuite | VF V1. |
 | Ranged Attacks | Attaques à distance | | |
-| Scars | Cicatrices | Séquelles | Les 12 entrées de la table seront traduites avec le lot 2. |
-| Hirelings | Suivants **(?)** | Mercenaires, Engagés, Recrues | « Mercenaires » réduit au combat, or la table inclut porteurs, guides, etc. |
+| Scars | Cicatrices | Séquelles | VF V1. Entrées de la table en VF V1 : Cicatrice durable, Coup sec, Malmené, Membre cassé, Malade, Réorienter une blessure à la tête, Paralysé, Assourdi, Rafraîchir la mémoire, Estropié, Blessure mortelle, Condamné. À reprendre au lot 2, sauf « Paralysé » (Hamstrung), qui se confond avec l'état de DEX 0 : je proposerai « Jarret tranché ». |
+| Hirelings | Mercenaires | Suivants, Engagés | VF V1. Réserve : la table V2 inclut porteurs, guides, etc., pas seulement des combattants. |
 
 ## Magie
 
 | Anglais | Proposition | Alternatives | Note |
 |---|---|---|---|
-| Spellbook | Grimoire | Livre de sort | Un grimoire = un seul sort. |
+| Spellbook | Livre de sorts | Grimoire | VF V1. |
 | Casting Spells | Lancer un sort | | |
-| Scroll | Parchemin | Rouleau | |
-| Relic | Relique | | |
+| Scroll | Parchemin | Rouleau | VF V1. |
+| Relic | Relique | | VF V1. |
 | Recharge | Recharge | | Condition de recharge d'une relique. |
 
 ## Personnage et inventaire
 
 | Anglais | Proposition | Alternatives | Note |
 |---|---|---|---|
-| Background | Historique **(?)** | Origine, Parcours, Passé | Les 20 historiques ont des noms propres (Aurifex, Hexenbane, Fletchwind…) : traduction des noms à décider plus tard. |
-| Character Traits | Traits de personnage | | Sous-tables : Physique → Physique ; Skin → Peau ; Hair → Cheveux ; Face → Visage ; Speech → Élocution ; Clothing → Vêtements ; Virtue → Vertu ; Vice → Vice. |
+| Background | Historique | Origine, Parcours | VF V1. En V1 c'est une simple table ; en V2 ce sont 20 historiques détaillés aux noms propres (Aurifex, Hexenbane…) : traduction des noms à décider plus tard. |
+| Character Traits | Traits de caractère | Traits de personnage | VF V1. Sous-tables identiques à la VF V1 : Physique, Peau, Cheveux, Visage, Élocution, Vêtements, Vertu, Vice. |
 | Bonds | Liens | Attaches | |
 | Omens | Présages | Augures | |
 | Inventory | Inventaire | | |
-| slot | emplacement | case | |
-| bulky | encombrant | volumineux | Occupe deux emplacements. |
+| slot | emplacement | case | VF V1. |
+| bulky | encombrant | volumineux | VF V1. Occupe deux emplacements. |
 | petty | négligeable **(?)** | léger, menu | Objet qui n'occupe pas d'emplacement. |
-| Gold Pieces (gp) | pièces d'or (po) | | Abréviation usuelle en français. |
+| Gold Pieces (gp) | pièces d'or (po) | | VF V1. |
 | Rations | Rations | | |
 | Marketplace | Marché | Échoppes | |
 | Upkeep & Recovery | Entretien et récupération | | |
 | Gear | Équipement | Matériel | |
-| Growth | Progression | Croissance, Évolution | |
-| Healing & Recovery | Soins et récupération | | |
+| Growth | Évolution | Progression | VF V1 (principe « Évolution »). |
+| Healing & Recovery | Guérison et récupération | Soins et récupération | VF V1 : « Guérison ». |
 
 ## Procédures et exploration
 

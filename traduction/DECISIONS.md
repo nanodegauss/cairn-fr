@@ -7,7 +7,7 @@ Statut : **à trancher par J**. Chaque point indique une recommandation. Une foi
 Le texte anglais parle souvent aux joueurs à la 2e personne (« You're disoriented and shaken », table des cicatrices) et décrit sinon les PJ à la 3e personne.
 
 - Options : vouvoiement ; tutoiement.
-- Recommandation : **vouvoiement**. Le texte s'adresse au groupe autant qu'à une personne, et c'est l'usage le plus courant des livres de règles francophones. Le tutoiement donne un ton plus direct, plus « OSR fanzine ».
+- Recommandation : **vouvoiement**, comme la VF V1. Le texte s'adresse au groupe autant qu'à une personne, et c'est l'usage le plus courant des livres de règles francophones. Le tutoiement donne un ton plus direct, plus « OSR fanzine ».
 
 ## 2. Genre et écriture inclusive
 
@@ -28,7 +28,7 @@ Recommandation (règles de l'Imprimerie nationale, usage courant) :
 ## 4. Termes de jeu
 
 - Majuscule et gras : reproduire la mise en forme de l'original (gras pour les termes définis, italique pour les qualités comme _bulky_), sans ajouter de majuscule française aux noms communs (« la fatigue » vs « la Fatigue » : à trancher). Recommandation : **majuscule initiale pour les termes de règles quand l'anglais en met** (Fatigue, Armure, Dégâts critiques), pour qu'on les repère.
-- Abréviations : FOR, DEX, VOL, PP (si retenu), po.
+- Abréviations : FOR, DEX, VOL, PC (protection des coups), po, comme la VF V1.
 
 ## 5. Notation des dés
 
@@ -39,7 +39,7 @@ Recommandation (règles de l'Imprimerie nationale, usage courant) :
 
 L'original utilise des pieds (« move up to 40ft »).
 - Options : convertir en mètres arrondis (40 ft ≈ 12 m) ; garder les pieds ; formulation qualitative.
-- Recommandation : **mètres arrondis** à un multiple pratique (40 ft → 12 m), sans mention des pieds.
+- Recommandation : **mètres arrondis** à un multiple pratique (40 ft → 12 m), sans mention des pieds. C'est le choix de la VF V1 (« jusqu'à 12 mètres »).
 
 ## 7. Noms de fichiers et adresses
 
@@ -63,4 +63,5 @@ Les titres génèrent des ancres (`#scars-table`) utilisées par des liens dans 
 
 ## 11. Liens et mentions vers cairnrpg.com
 
+- La VF V1 (fr.cairnrpg.com, équipe LeCrapal, Bruno Bord, David) reste en ligne pour la 1re édition. Recommandation : la créditer pour la terminologie reprise et, idéalement, prévenir son équipe du projet V2 (licence CC-BY-SA 4.0 : attribution requise si on reprend du texte, pas seulement des termes).
 - Recommandation : garder les liens vers les ressources de l'auteur (boutique, PDF, Discord), ajouter sur l'accueil une mention « traduction non officielle » tant que l'auteur n'a pas validé, et créditer l'auteur et la licence comme le demande le guide de localisation.
