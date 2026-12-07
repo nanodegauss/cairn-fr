@@ -25,9 +25,9 @@ Les personnages peuvent être puissants, mais ils restent vulnérables aux bless
 
 Les dés ne reflètent pas toujours la difficulté d'un obstacle ni son issue. Le succès et l'échec reposent plutôt sur des éléments du monde du jeu, arbitrés par le Gardien en dialogue avec les joueurs.
 
-### Évolution
+### Progression
 
-Les personnages changent par une progression ancrée dans le monde du jeu : ils acquièrent de nouvelles compétences et capacités en survivant à des événements dangereux et en surmontant des obstacles.
+Les personnages évoluent au fil de leurs avancées dans le monde du jeu : ils acquièrent de nouvelles compétences et capacités en survivant à des événements dangereux et en surmontant des obstacles.
 
 ### Choix des joueurs
 
