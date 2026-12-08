@@ -123,4 +123,4 @@ Source des termes : `second-edition/players-guide/` (commit `6cec052`).
 
 ## Noms propres (non traduits)
 
-Cairn, Vald. À trancher : « The Wood » → « le Bois » et « The Roots » → « les Racines » (proposés), noms des historiques.
+Cairn, Vald. **Validé J** (2026-12-08) : « The Wood » → « la Forêt » avec une majuscule pour ce lieu. À trancher : « The Roots » → « les Racines » (proposé), noms des historiques.
