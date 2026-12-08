@@ -15,7 +15,7 @@ Le rôle du Gardien est d'agir en arbitre neutre et de présenter clairement les
 
 ### Pas de classe
 
-Le rôle ou les compétences d'un personnage ne sont pas limités par une classe unique. Ce sont l'équipement qu'il transporte et son vécu qui définissent sa spécialité.
+Le rôle ou les compétences d'un personnage ne sont pas limités par une classe unique. Ce sont l'équipement qu'il porte et ses expériences qui définissent sa spécialité.
 
 ### Mort
 
