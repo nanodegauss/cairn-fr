@@ -11,7 +11,7 @@ translation_credit: >-
   Texte sous licence [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 ---
 
-Cairn est un jeu d'aventure qui consiste à explorer la Forêt, sombre et mystérieuse, remplie de gens étranges, de trésors cachés et de monstruosités innommables. La création de personnages est rapide et aléatoire, les aventures sont tendues et récompensent l'exploration prudente, et les combats sont frénétiques et meurtriers. Le jeu a été écrit par [Yochai Gal](https://newschoolrevolution.com). Il existe désormais plusieurs éditions (voir le menu latéral), dont les règles sont toutes compatibles entre elles.
+Cairn est un jeu d'aventure qui consiste à explorer la Forêt, sombre et mystérieuse, remplie d'étranges personnages, de trésors cachés et de monstruosités innommables. La création de personnages est rapide et aléatoire, les aventures sont tendues et récompensent l'exploration prudente, et les combats sont frénétiques et meurtriers. Le jeu a été écrit par [Yochai Gal](https://newschoolrevolution.com). Il existe désormais plusieurs éditions (voir le menu latéral), dont les règles sont toutes compatibles entre elles.
 
 Le texte intégral est sous licence [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Vous trouverez les [fichiers sources](https://github.com/yochaigal/cairn).
 
