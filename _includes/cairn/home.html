@@ -8,7 +8,7 @@
 {%- assign sheets = art | append: 'builder/sheets/' -%}
 <section class="hero" aria-labelledby="home-title"><div class="wrap">
   <h1 id="home-title" class="hero-logo" tabindex="-1">{% include cairn-logo.svg %}<span class="sr-only">Cairn</span></h1>
-  <p class="lede">{{ H.hero | default: page.title }}</p>
+  <p class="lede"{% if page.lang %} lang="{{ page.lang }}"{% endif %}>{{ H.hero | default: page.title }}</p>
   <div class="actions">
     <a class="btn btn-primary" href="{{ '/second-edition/players-guide/core-rules/' | relative_url }}">Read the rules, free</a>
     <a class="btn btn-secondary" href="{{ '/second-edition/game-files/' | relative_url }}">Download the PDFs</a>
@@ -104,7 +104,10 @@
       {%- endif %}
       <div class="news-part">
         <h3 class="eyebrow">Share your work</h3>
-        <p class="lede">{{ H.share | join: ' ' }}</p>
+        <p class="lede"{% if page.lang %} lang="{{ page.lang }}"{% endif %}>{{ H.share | join: ' ' }}</p>
+        {%- if page.translation_credit %}
+        <div class="news-more"{% if page.lang %} lang="{{ page.lang }}"{% endif %}>{{ page.translation_credit | markdownify }}</div>
+        {%- endif %}
         <div class="actions">
           <a class="btn btn-primary" href="{{ '/submissions/submission-guide/' | relative_url }}">Submit your adventure or monster</a>
           <a class="btn btn-secondary" href="{{ '/discord-server/' | relative_url }}">Join the Discord</a>
