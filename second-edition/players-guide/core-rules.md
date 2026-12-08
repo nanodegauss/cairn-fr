@@ -13,7 +13,7 @@ Chacune des trois **caractéristiques** sert dans des situations différentes (v
 
 - **Force (FOR)**. Sert aux sauvegardes qui exigent de la puissance physique, par exemple pour soulever une grille, tordre des barreaux ou résister à un poison.
 - **Dextérité (DEX)**. Sert aux sauvegardes qui exigent de l’adresse, de la rapidité ou des réflexes, par exemple pour esquiver, grimper, se déplacer furtivement ou garder l’équilibre.
-- **Volonté (VOL)**. Sert aux sauvegardes pour persuader, tromper, interroger, intimider, charmer, provoquer ou manipuler des sorts.
+- **Volonté (VOL.)**. Sert aux sauvegardes pour persuader, tromper, interroger, intimider, charmer, provoquer ou manipuler des sorts.
 
 ## Sauvegardes
 
@@ -23,25 +23,25 @@ Chacune des trois **caractéristiques** sert dans des situations différentes (v
 
 ## Soins et récupération
 
-- Se reposer quelques instants et boire un peu d’eau permet de récupérer les PC perdus, mais peut laisser le groupe exposé. Des bandages peuvent stabiliser un personnage qui a subi des dégâts critiques.
-- Il faut généralement une semaine de repos et l’aide d’un soigneur ou d’une autre personne qualifiée pour récupérer les points de caractéristique perdus (voir **Dégâts critiques**).
+- Les **PC** représentent la protection des coups, c’est-à-dire la capacité à éviter les dégâts en combat. Un personnage récupère les PC perdus en se reposant quelques instants et en buvant un peu d’eau, mais cette pause peut laisser le groupe exposé. Des bandages peuvent stabiliser un personnage qui a subi des dégâts critiques.
+- Les points perdus en Force, en Dextérité ou en Volonté (voir **Dégâts critiques**) se récupèrent généralement après une semaine de repos. Un soigneur ou une autre personne qualifiée peut faciliter cette récupération.
 - Certains soins sont gratuits. Les soins magiques ou les moyens de récupérer plus vite peuvent avoir un coût.
 
-## Privation et fatigue
+## Épuisement et fatigue
 
-- Un PJ dont un besoin essentiel, comme manger ou se reposer, n’est pas satisfait est **privé**. S’il est **privé** pendant plus d’une journée, il ajoute une **fatigue** à son inventaire pour chaque journée de privation. Tant qu’il est **privé**, il ne peut récupérer ni PC ni points de caractéristique, ni libérer les emplacements occupés par la **fatigue**.
-- Un PJ peut aussi devoir ajouter de la **fatigue** après avoir lancé un sort ou à la suite d’un événement dans la fiction. Chaque fatigue occupe un emplacement jusqu’à ce que le PJ puisse récupérer, par exemple en passant une nuit complète dans un endroit sûr.
+- Un PJ qui manque de nourriture, de repos ou d’un autre besoin essentiel est **épuisé**. Si cet état dure plus d’une journée, ajoutez une **fatigue** à son inventaire pour chaque journée d’épuisement. Tant qu’il est **épuisé**, le PJ ne récupère ni PC ni points de caractéristique et ne libère aucun emplacement occupé par la **fatigue**.
+- Lancer un sort ou subir certains événements en jeu peut aussi ajouter de la **fatigue** à l’inventaire du PJ. Chaque fatigue occupe un emplacement jusqu’à ce que le PJ puisse récupérer, par exemple en passant une nuit complète dans un endroit sûr.
 - Si un personnage doit ajouter de la **fatigue** à son inventaire alors qu’il n’a plus d’emplacement libre, il doit se défaire d’un objet de son inventaire.
 
 ## Armure
 
-- Avant de déterminer combien de PC la cible perd, soustrayez sa valeur d’**armure** du résultat du jet de dégâts.
+- Soustrayez le bonus d’**armure** de la cible au résultat du jet de dégâts. Les dégâts restants sont retirés de ses PC.
 - Les boucliers et protections similaires offrent un bonus de défense (par exemple, +1 en armure) tant que le personnage les tient ou les porte. Selon la situation dans la fiction, ils peuvent offrir d’autres avantages.
-- Un PJ, un PNJ ou un monstre ne peut pas avoir plus de 3 en armure.
+- Le bonus de défense total d’un PJ, d’un PNJ ou d’un monstre ne peut pas dépasser +3 en armure.
 
 ## Réactions
 
-Quand les PJ rencontrent un PNJ dont la réaction au groupe n’est pas évidente, le Gardien peut lancer 2d6 et consulter la table suivante.
+Si le Gardien hésite sur la manière dont un PNJ réagit en rencontrant les PJ, il peut lancer 2d6 et consulter la table suivante.
 
 | 2 | 3–5 | 6–8 | 9–11 | 12 |
 | :----- | :--- | :----- | :--- | :----- |
@@ -49,15 +49,15 @@ Quand les PJ rencontrent un PNJ dont la réaction au groupe n’est pas évident
 
 ## Moral
 
-- Les ennemis doivent réussir une sauvegarde de VOL pour éviter de fuir quand ils subissent leur première perte, puis de nouveau quand ils ont perdu la moitié de leurs effectifs.
-- Certains groupes peuvent utiliser la VOL de leur chef à la place de la leur. Un ennemi solitaire effectue cette sauvegarde quand ses PC tombent à 0.
+- Les ennemis doivent réussir une sauvegarde de VOL. pour éviter de fuir quand ils subissent leur première perte, puis de nouveau quand ils ont perdu la moitié de leurs effectifs.
+- Certains groupes peuvent utiliser la VOL. de leur chef à la place de la leur. Quand il tombe à 0 PC, un ennemi qui combat seul doit réussir une sauvegarde de VOL. pour ne pas prendre la fuite.
 - Le moral n’affecte pas les PJ.
 
 ## Mercenaires
 
 - Un groupe d’aventuriers peut recruter des mercenaires pour bénéficier de leurs compétences, de leurs connaissances et de leur formation au cours d’une expédition.
 - Pour créer un mercenaire, choisissez un rôle approprié dans la table des [mercenaires](/second-edition/players-guide/marketplace#hirelings-per-day). Lancez 3d6 pour chaque caractéristique et 1d6 pour ses PC. Donnez-lui un **équipement** adapté à sa fonction, puis faites des jets dans les tables de traits de caractère pour l’étoffer.
-- Vous pouvez aussi choisir un [**historique**](/second-edition/players-guide/character-creation#backgrounds) et un **nom** appropriés dans le guide de [création de personnage](/second-edition/players-guide/character-creation). Faites des jets dans les tables de cet historique ou choisissez les résultats. Lancez ensuite les dés pour déterminer ses rations, ses pièces d’or, ses caractéristiques, ses PC et son âge.
+- Vous pouvez aussi choisir un [**historique**](/second-edition/players-guide/character-creation#backgrounds) et un **nom** dans le guide de [création de personnage](/second-edition/players-guide/character-creation). Lancez les dés pour obtenir un résultat dans chaque table de cet historique, ou choisissez directement les résultats. Lancez ensuite les dés pour déterminer ses rations, ses pièces d’or, ses caractéristiques, ses PC et son âge.
 
 ## Dé du destin
 
