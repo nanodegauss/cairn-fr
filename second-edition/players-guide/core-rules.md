@@ -1,68 +1,68 @@
 ---
 layout: default
-title: Core Rules
+title: Règles de base
 parent: Player's Guide
 grand_parent: Second Edition
 ---
 
-# Core Rules
+# Règles de base
 
-## Attributes
+## Caractéristiques
 
-Each of the three **Attributes** are used in different circumstances. (See **Saves**, below.)
+Chacune des trois **caractéristiques** sert dans des situations différentes (voir **Sauvegardes** ci-dessous).
 
-- **Strength (STR)**: Used for saves requiring physical power, like lifting gates, bending bars, resisting poison, etc.
-- **Dexterity (DEX)**: Used for saves requiring poise, speed, reflexes, dodging, climbing, sneaking, balancing, etc.
-- **Willpower (WIL)**: Used for saves to persuade, deceive, interrogate, intimidate, charm, provoke, manipulate spells, etc.
+- **Force (FOR)**. Sert aux sauvegardes qui exigent de la puissance physique, par exemple pour soulever une grille, tordre des barreaux ou résister à un poison.
+- **Dextérité (DEX)**. Sert aux sauvegardes qui exigent de l’adresse, de la rapidité ou des réflexes, par exemple pour esquiver, grimper, se déplacer furtivement ou garder l’équilibre.
+- **Volonté (VOL)**. Sert aux sauvegardes pour persuader, tromper, interroger, intimider, charmer, provoquer ou manipuler des sorts.
 
-## Saves
+## Sauvegardes
 
-- A save is a roll to avoid negative outcomes from risky choices. Characters roll a d20 and compare the results to the appropriate attribute. If they roll equal to or under that attribute, they succeed. Otherwise, they fail. A 1 is always a success, and a 20 is always a failure.
-- If two opponents are each trying to overcome the other, whoever is most at risk should save.
-- If two characters need to take an action together, whoever is most at risk should save (usually the character with the lowest relevant Attribute).
+- Une sauvegarde est un jet qui permet d’éviter les conséquences négatives d’un choix risqué. Le personnage lance un d20 et compare le résultat à la caractéristique appropriée. Si le résultat est inférieur ou égal à sa valeur, la sauvegarde réussit. Sinon, elle échoue. Un 1 est toujours une réussite et un 20 est toujours un échec.
+- Si deux adversaires cherchent à prendre le dessus l’un sur l’autre, celui qui court le plus grand risque effectue la sauvegarde.
+- Si deux personnages doivent agir ensemble, celui qui court le plus grand risque effectue la sauvegarde. C’est généralement celui dont la valeur dans la caractéristique concernée est la plus basse.
 
-## Healing & Recovery
+## Soins et récupération
 
-- Resting for a few moments and having a drink of water restores lost HP but may leave the party exposed. Bandages can stabilize a character that has taken critical damage.
-- Attribute loss (see **Critical Damage**) can usually be restored with a week's rest, facilitated by a healer or other appropriate source of expertise. 
-- Some healing services are free, while magical or more expedient means of recovery may come at a cost. 
+- Se reposer quelques instants et boire un peu d’eau permet de récupérer les PC perdus, mais peut laisser le groupe exposé. Des bandages peuvent stabiliser un personnage qui a subi des dégâts critiques.
+- Il faut généralement une semaine de repos et l’aide d’un soigneur ou d’une autre personne qualifiée pour récupérer les points de caractéristique perdus (voir **Dégâts critiques**).
+- Certains soins sont gratuits. Les soins magiques ou les moyens de récupérer plus vite peuvent avoir un coût.
 
-## Deprivation & Fatigue
+## Privation et fatigue
 
-- A PC that lacks a crucial need (such as food or rest) is **Deprived**. Anyone **Deprived** for more than a day adds **Fatigue** to their inventory, one for each day. A **Deprived** PC cannot recover HP, Attributes, or item slots from **Fatigue**.
-- A PC may also be forced to add **Fatigue** after casting spells or due to events occurring in the fiction. Each Fatigue occupies one slot and lasts until the PC is able to recuperate (such as with a full night’s rest in a safe spot).
-- If a character is forced to add **Fatigue** to their inventory but they have no free slots, they must drop an item from their inventory.
+- Un PJ dont un besoin essentiel, comme manger ou se reposer, n’est pas satisfait est **privé**. S’il est **privé** pendant plus d’une journée, il ajoute une **fatigue** à son inventaire pour chaque journée de privation. Tant qu’il est **privé**, il ne peut récupérer ni PC ni points de caractéristique, ni libérer les emplacements occupés par la **fatigue**.
+- Un PJ peut aussi devoir ajouter de la **fatigue** après avoir lancé un sort ou à la suite d’un événement dans la fiction. Chaque fatigue occupe un emplacement jusqu’à ce que le PJ puisse récupérer, par exemple en passant une nuit complète dans un endroit sûr.
+- Si un personnage doit ajouter de la **fatigue** à son inventaire alors qu’il n’a plus d’emplacement libre, il doit se défaire d’un objet de son inventaire.
 
-## Armor
+## Armure
 
-- Before calculating damage to HP, subtract the target's **Armor** value from the result of damage rolls. 
-- Shields and similar armor provide a bonus defense (e.g. +1 Armor), but only while the item is held or worn. Some may also provide additional benefits, depending on the fiction.
-- A PC, NPC, or monster cannot have more than 3 Armor.  
+- Avant de déterminer combien de PC la cible perd, soustrayez sa valeur d’**armure** du résultat du jet de dégâts.
+- Les boucliers et protections similaires offrent un bonus de défense (par exemple, +1 en armure) tant que le personnage les tient ou les porte. Selon la situation dans la fiction, ils peuvent offrir d’autres avantages.
+- Un PJ, un PNJ ou un monstre ne peut pas avoir plus de 3 en armure.
 
-## Reactions
+## Réactions
 
-When the PCs encounter an NPC whose reaction to the party is not obvious, the Warden may roll 2d6 and consult the following table:
+Quand les PJ rencontrent un PNJ dont la réaction au groupe n’est pas évidente, le Gardien peut lancer 2d6 et consulter la table suivante.
 
-|    2    | 3-5  |   6-8   | 9-11 |   12    |
+| 2 | 3–5 | 6–8 | 9–11 | 12 |
 | :----- | :--- | :----- | :--- | :----- |
-| Hostile | Wary | Curious | Kind | Helpful |
+| Hostile | Méfiant | Curieux | Gentil | Serviable |
 
-## Morale
+## Moral
 
-- Enemies must pass a WIL save to avoid fleeing when they take their first casualty and again when they lose half their number. 
-- Some groups may use their leader's WIL in place of their own. Lone foes must save when they're reduced to 0 HP. 
-- Morale does not affect PCs.
+- Les ennemis doivent réussir une sauvegarde de VOL pour éviter de fuir quand ils subissent leur première perte, puis de nouveau quand ils ont perdu la moitié de leurs effectifs.
+- Certains groupes peuvent utiliser la VOL de leur chef à la place de la leur. Un ennemi solitaire effectue cette sauvegarde quand ses PC tombent à 0.
+- Le moral n’affecte pas les PJ.
 
-## Hirelings
+## Mercenaires
 
-- Adventuring parties can recruit hirelings, relying on their unique skills, knowledge, and training to aid in expeditions.  
-- To create a hireling, choose an appropriate role from the [Hirelings](/second-edition/players-guide/marketplace#hirelings-per-day) table in the Marketplace. Roll 3d6 for each attribute and 1d6 for their HP. Give them **equipment** appropriate to their station, then roll on the Character Traits tables to further flesh them out.
-- Alternatively, choose an appropriate [**background**](/second-edition/players-guide/character-creation#backgrounds) and **name** from the [Character Creation](/second-edition/players-guide/character-creation) guide. Roll (or choose from) the tables for that background. Then roll for Rations, Gold Pieces, Attributes, HP, and age. 
+- Un groupe d’aventuriers peut recruter des mercenaires pour bénéficier de leurs compétences, de leurs connaissances et de leur formation au cours d’une expédition.
+- Pour créer un mercenaire, choisissez un rôle approprié dans la table des [mercenaires](/second-edition/players-guide/marketplace#hirelings-per-day). Lancez 3d6 pour chaque caractéristique et 1d6 pour ses PC. Donnez-lui un **équipement** adapté à sa fonction, puis faites des jets dans les tables de traits de caractère pour l’étoffer.
+- Vous pouvez aussi choisir un [**historique**](/second-edition/players-guide/character-creation#backgrounds) et un **nom** appropriés dans le guide de [création de personnage](/second-edition/players-guide/character-creation). Faites des jets dans les tables de cet historique ou choisissez les résultats. Lancez ensuite les dés pour déterminer ses rations, ses pièces d’or, ses caractéristiques, ses PC et son âge.
 
-## Die of Fate  
+## Dé du destin
 
-- Optionally, roll 1d6 whenever the outcome of an event is uncertain or to simulate an element of randomness and chance.
-- A roll of 4 or more generally favors the PCs, while a roll of 3 or under usually means bad luck for the PCs.
+- Vous pouvez lancer 1d6 quand l’issue d’un événement est incertaine ou pour laisser une part au hasard.
+- Un résultat de 4 ou plus est généralement favorable aux PJ. Un résultat de 3 ou moins leur porte généralement malchance.
 
 ## Combat
 
