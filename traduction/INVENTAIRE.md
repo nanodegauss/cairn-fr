@@ -1,5 +1,7 @@
 # Inventaire des fichiers à traduire
 
+Voir le [plan du projet](PLAN.md) pour les sources et l'ordre de travail, et la [méthode](METHODE.md) pour préparer et relire chaque lot.
+
 Source : `yochaigal/cairn`, commit `6cec052` (3 décembre 2026). Comptes de mots bruts (`wc -w`, front matter et syntaxe Markdown inclus), donc approximatifs.
 
 Périmètre retenu : **seconde édition** uniquement. La première édition a déjà un site français (la page `localization/first-edition/french.md` redirige vers fr.cairnrpg.com) ; aucune traduction française de la seconde édition n'est listée dans `localization/second-edition/`.
