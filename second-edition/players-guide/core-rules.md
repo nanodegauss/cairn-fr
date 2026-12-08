@@ -68,98 +68,100 @@ Si le Gardien hésite sur la manière dont un PNJ réagit en rencontrant les PJ,
 
 ### Rounds
 
-- A **Round** is roughly ten seconds of in-game time and proceeds with each side taking turns. Each round starts with any PC that is able to act, followed by their opponents. _The result of each side's actions occur simultaneously_. 
-- During the _first round of combat_, each PC must make a DEX save in order to act. Special circumstances, abilities, items, or skills may negate this requirement. PCs that fail their save _lose their turn_ for this round.
-- Their opponents then take their turn, and the first round ends. The next round begins with the PCs taking their turn, followed by their opponents, and so on until combat has ended with one side defeated or fled.
+- Un **round** dure environ dix secondes dans le jeu. Chaque camp joue à son tour. Les PJ en mesure d’agir commencent, puis leurs adversaires jouent. _Les actions des deux camps produisent leurs effets simultanément._
+- Au _premier round de combat_, chaque PJ doit réussir une sauvegarde de DEX pour agir. Des circonstances particulières, des capacités, des objets ou des compétences peuvent dispenser de cette sauvegarde. Les PJ qui échouent _perdent leur tour_ pour ce round.
+- Les adversaires jouent ensuite leur tour, ce qui termine le premier round. Au round suivant, les PJ jouent de nouveau en premier, suivis de leurs adversaires. Le combat se poursuit ainsi jusqu’à ce qu’un camp soit vaincu ou ait pris la fuite.
 
 ### Actions
 
-On their turn, a character may move up to 40ft and take up to one action. This may be casting a spell, attacking, moving for a second time, or some other reasonable action. Each round, the PCs declare what they are doing before dice are rolled. If a character attempts something risky, the Warden calls for a save for appropriate players or NPCs. 
+À son tour, un personnage peut se déplacer de 12 mètres au maximum et effectuer une action. Il peut, par exemple, lancer un sort, attaquer, se déplacer une deuxième fois ou tenter toute autre action raisonnable. À chaque round, les PJ annoncent ce qu’ils font avant de lancer les dés. Si un personnage tente une action risquée, le Gardien demande aux joueurs ou aux PNJ concernés d’effectuer une sauvegarde.
 
-### Attacking & Damage
+### Attaque et dégâts
 
-- The attacker rolls their weapon die and subtracts the target's armor, then deals the remaining total to their opponent's HP. Attacks in combat automatically hit.
-- If multiple attackers target the same foe, roll all damage dice and keep the single highest result. All actions are declared before being resolved.
-- If an attack would take a PC's HP exactly to 0, refer to the [Scars](#scars-table) table to see how they are uniquely impacted.
+- L’attaquant lance le dé de son arme et soustrait l’armure de la cible. Les dégâts restants sont retirés des PC de la cible. En combat, les attaques touchent automatiquement.
+- Si plusieurs attaquants visent le même adversaire, lancez tous les dés de dégâts et gardez uniquement le résultat le plus élevé. Toutes les actions sont annoncées avant d’être résolues.
+- Si une attaque fait tomber les PC d’un PJ à exactement 0, consultez la [table des cicatrices](#table-des-cicatrices) pour savoir ce qui lui arrive.
 
-### Attack Modifiers
+### Modificateurs d’attaque
 
-- If fighting from a position of weakness (such as through cover or with bound hands), the attack is _Impaired_, and the attacker must roll 1d4 damage regardless of the attacks damage die. Unarmed attacks always do d4 damage.
-- If fighting from a position of advantage (such as against a helpless foe or through a daring maneuver), the attack is _Enhanced_, allowing the attacker to roll 1d12 damage instead of their normal die.
-- Attacks with the _Blast_ quality affect all targets in the noted area, rolling separately for each affected character. This can be anything from explosions to a dragon’s breath or the impact of a meteorite. If unsure how many targets can be affected, _roll the related damage die for a result_.
-- If attacking with two weapons at the same time, roll both damage dice and keep the single highest result (denoted with a plus symbol, e.g. d8+d8).
+- Si l’attaquant est en mauvaise posture, par exemple si sa cible est à couvert ou s’il a les mains liées, son attaque est _atténuée_. Il lance 1d4 pour les dégâts, quel que soit le dé habituel de l’attaque. Une attaque à mains nues inflige toujours d4 dégâts.
+- Si l’attaquant est en position avantageuse, par exemple face à un adversaire sans défense ou grâce à une manœuvre audacieuse, son attaque est _renforcée_. Il lance alors 1d12 à la place du dé habituel.
+- Une attaque _explosive_ affecte toutes les cibles dans la zone indiquée. Lancez les dés séparément pour chaque personnage touché. Il peut s’agir d’une explosion, du souffle d’un dragon ou de l’impact d’une météorite. Si le nombre de cibles possibles est incertain, _lancez le dé de dégâts de l’attaque pour le déterminer_.
+- Si un personnage attaque avec deux armes à la fois, lancez les deux dés de dégâts et gardez uniquement le résultat le plus élevé. Le signe « + » indique cette combinaison, par exemple d8+d8.
 
-### Critical Damage
+### Dégâts critiques
 
-- Damage that reduces a target's HP below zero is subtracted _from their STR_ by the amount of damage remaining. The target must then immediately make a STR save to avoid taking **Critical Damage**, using their _new STR score_. On a success, the target is still in the fight (albeit with a lower STR score) and must continue to make critical damage saves when incurring damage.
-- Any PC that suffers Critical Damage cannot do anything but crawl weakly, grasping for life. If given aid (such as bandages), they will stabilize. If left untreated, they die within the hour. NPCs and monsters that fail a Critical Damage save are considered dead, per the **Warden's** discretion. Additionally, some enemies will have special abilities or effects that are triggered when their target fails a critical damage save. 
+- Si les dégâts font tomber les PC de la cible en dessous de 0, retranchez les dégâts qui dépassent ses PC de sa FOR. La cible doit aussitôt réussir une sauvegarde de FOR, avec sa _nouvelle valeur de FOR_, pour éviter de subir des **dégâts critiques**. Si elle réussit, elle peut continuer à se battre avec cette FOR réduite et doit de nouveau effectuer une sauvegarde contre les dégâts critiques chaque fois qu’elle subit des dégâts.
+- Un PJ qui subit des dégâts critiques peut à peine ramper. Si on lui porte secours, par exemple en lui posant des bandages, son état se stabilise. Sans soins, il meurt dans l’heure. Les PNJ et les monstres qui échouent à une sauvegarde contre les dégâts critiques sont considérés comme morts, à la discrétion du **Gardien**. Certains ennemis ont aussi des capacités ou des effets spéciaux qui se déclenchent quand leur cible échoue à cette sauvegarde.
 
-### Attribute Loss
+### Perte de points de caractéristique
 
-- If a PC takes damage outside of combat, they should instead receive damage to an Attribute, typically STR.
-- If a PC's STR is reduced to 0, they die. If their DEX is reduced to 0, they are paralyzed. If their WIL is reduced to 0, they are delirious. Complete DEX and WIL loss renders the character unable to act until they are restored through extended rest or by extraordinary means.
+- Lorsqu’un PJ subit des dégâts hors combat, retirez les points à une caractéristique, généralement la FOR.
+- Un PJ dont la FOR tombe à 0 meurt. Si sa DEX tombe à 0, il est paralysé. Si sa VOL. tombe à 0, il délire. La perte totale de la DEX et de la VOL. empêche le personnage d’agir jusqu’à ce qu’il récupère grâce à un repos prolongé ou à des moyens extraordinaires.
 
-### Character Death
+### Mort d’un personnage
 
-- When a character dies, the player should create a new character or take control of a hireling. They immediately join the party in order to reduce downtime.
+- Quand son personnage meurt, le joueur crée un nouveau personnage ou prend le contrôle d’un mercenaire. Ce personnage rejoint aussitôt le groupe pour que le joueur puisse reprendre la partie rapidement.
 
-### Detachments
+### Détachements
 
-- Large groups of similar combatants fighting together are treated as a single _Detachment_. When a _detachment_ takes **Critical Damage**, it is routed or significantly weakened. When it reaches 0 STR, it is destroyed.
-- Attacks against detachments by individuals are _impaired_ (excluding _blast_ damage). Attacks against individuals by detachments are _enhanced_ and deal _blast_ damage.
+- Un grand groupe de combattants semblables qui se battent ensemble forme un seul _détachement_. S’il subit des **dégâts critiques**, il est mis en déroute ou considérablement affaibli. Quand sa FOR tombe à 0, il est anéanti.
+- Les attaques d’individus contre un détachement sont _atténuées_, sauf si elles infligent des dégâts _explosifs_. Les attaques d’un détachement contre des individus sont _renforcées_ et infligent des dégâts _explosifs_.
 
-### Retreat
+### Retraite
 
-- Running away from a dire situation always requires a successful DEX save, as well as a safe destination to run to.
+- Pour fuir une situation désespérée, il faut toujours réussir une sauvegarde de DEX et disposer d’un endroit sûr où se réfugier.
 
-### Ranged Attacks
+### Attaques à distance
 
-- Ranged weapons can target any enemy near enough to see the whites of their eyes. Attacks against especially distant targets are _Impaired_.
-- Ammunition is not tracked unless otherwise specified. 
+- Une arme à distance peut viser tout ennemi assez proche pour qu’on voie le blanc de ses yeux. Les attaques contre des cibles particulièrement éloignées sont _atténuées_.
+- Sauf indication contraire, on ne compte pas les munitions.
 
-## Scars
+## Cicatrices
 
-If damage to a PC would reduce their HP to exactly 0, look up the result on the table below based on the _amount of HP lost in the attack_. For example, if a PC went from 3 HP to 0 HP, they would look at entry #3 (Walloped). 
+Si des dégâts font tomber les PC d’un PJ à exactement 0, consultez la table ci-dessous en prenant pour indice _le nombre de PC perdus lors de l’attaque_. Par exemple, un PJ qui passe de 3 PC à 0 consulte le résultat nº 3 (« Malmené »).
 
-### Scars Table
+<a name="scars-table"></a>
 
-| **HP Lost** | **Result**                                                                                                                                                                                                                |
-| :----------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1           | Lasting Scar: Roll 1d6. 1: Neck, 2: Hands, 3: Eye, 4: Chest, 5: Legs, 6: Ear. Roll 1d6. If the total is higher than your max HP, take the new result.                                                                     |
-| 2           | Rattling Blow: You’re disoriented and shaken. Describe how you refocus. Roll 1d6. If the total is higher than your max HP, take the new result.                                                                           |
-| 3           | Walloped: You’re sent flying and land flat on your face, winded. You are deprived until you rest for a few hours. Then, roll 1d6. Add that amount to your max HP.                                                         |
-| 4           | Broken Limb: Roll 1d6. 1-2: Leg, 3-4: Arm, 5: Rib, 6: Skull. Once mended, roll 2d6. If the total is higher than your max HP, take the new result.                                                                         |
-| 5           | Diseased: You’re afflicted with a gross, uncomfortable infection. When you get over it, roll 2d6. If the total is higher than your max HP, take the new result.                                                           |
-| 6           | Reorienting Head Wound: Roll 1d6. 1-2: STR, 3-4: DEX, 5-6: WIL. Roll 3d6. If the total is higher than your current attribute, take the new result.                                                                        |
-| 7           | Hamstrung: You can barely move until you get serious help and rest. After recovery, roll 3d6. If the total is higher than your max DEX, take the new result.                                                              |
-| 8           | Deafened: You cannot hear anything until you find extraordinary aid. Regardless, make a WIL save. If you pass, increase your max WIL by 1d4.                                                                              |
-| 9           | Re-brained: Some hidden part of your psyche is knocked loose. Roll 3d6. If the total is higher than your max WIL, take the new result.                                                                                    |
-| 10          | Sundered: An appendage is torn off, crippled, or useless. (The Warden will tell you which.) Then make a WIL save. If you pass, increase your max WIL by 1d6.                                                                |
-| 11          | Mortal Wound: You are deprived and out of action. You die in one hour unless healed. Upon recovery, roll 2d6. Take the new result as your max HP.                                                                         |
-| 12          | Doomed: Death seemed ever so close, but somehow you survived. If your next save against critical damage is a fail, you die horribly. If you pass, roll 3d6. If the total is higher than your max HP, take the new result. |
+### Table des cicatrices
 
-## Magic
+| **PC perdus** | **Résultat** |
+| :--- | :--- |
+| 1 | **Cicatrice durable.** Lancez 1d6. 1 = cou, 2 = mains, 3 = œil, 4 = poitrine, 5 = jambes, 6 = oreille. Lancez 1d6. Si le résultat dépasse votre maximum de PC, il devient votre nouveau maximum. |
+| 2 | **Coup sec.** Vous êtes désorienté et secoué. Décrivez comment vous reprenez vos esprits. Lancez 1d6. Si le résultat dépasse votre maximum de PC, il devient votre nouveau maximum. |
+| 3 | **Malmené.** Vous êtes projeté en l’air et retombez à plat ventre, le souffle coupé. Vous êtes épuisé jusqu’à ce que vous vous reposiez quelques heures. Lancez ensuite 1d6 et ajoutez le résultat à votre maximum de PC. |
+| 4 | **Fracture.** Lancez 1d6. 1–2 = jambe, 3–4 = bras, 5 = côte, 6 = crâne. Une fois guéri, lancez 2d6. Si le total dépasse votre maximum de PC, il devient votre nouveau maximum. |
+| 5 | **Infection.** Vous souffrez d’une infection répugnante et pénible. Une fois guéri, lancez 2d6. Si le total dépasse votre maximum de PC, il devient votre nouveau maximum. |
+| 6 | **Choc à la tête.** Lancez 1d6. 1–2 = FOR, 3–4 = DEX, 5–6 = VOL. Lancez 3d6. Si le total dépasse la valeur actuelle de cette caractéristique, il devient sa nouvelle valeur. |
+| 7 | **Paralysé.** Vous pouvez à peine bouger tant que vous n’avez pas reçu de soins importants et pris du repos. Une fois rétabli, lancez 3d6. Si le total dépasse votre maximum de DEX, il devient votre nouveau maximum. |
+| 8 | **Assourdi.** Vous n’entendez plus rien tant que vous n’avez pas reçu une aide hors du commun. Dans tous les cas, effectuez une sauvegarde de VOL. Si vous réussissez, augmentez votre maximum de VOL. de 1d4. |
+| 9 | **Mémoire ravivée.** Une part enfouie de votre psyché refait surface. Lancez 3d6. Si le total dépasse votre maximum de VOL., il devient votre nouveau maximum. |
+| 10 | **Estropié.** Une partie de votre corps est arrachée, mutilée ou inutilisable. Le Gardien vous indique laquelle. Effectuez ensuite une sauvegarde de VOL. Si vous réussissez, augmentez votre maximum de VOL. de 1d6. |
+| 11 | **Blessure mortelle.** Vous êtes épuisé et hors d’état d’agir. Sans soins, vous mourrez dans l’heure. Si vous vous rétablissez, lancez 2d6. Le total devient votre nouveau maximum de PC. |
+| 12 | **Condamné.** La mort semblait toute proche, mais vous avez survécu. Si vous échouez à votre prochaine sauvegarde contre les dégâts critiques, vous mourrez de façon horrible. Si vous réussissez, lancez 3d6. Si le total dépasse votre maximum de PC, il devient votre nouveau maximum. |
 
-### Spellbooks 
+## Magie
 
-- **Spellbooks** contain a single spell and take up one slot. They cannot be easily transcribed or created; instead they are recovered from places like tombs, dungeons, and manors.
-- Spellbooks sometimes display unusual properties or limitations, such as producing a foul or unearthly smell when opened, possessing an innate intelligence, or being legible only when held in moonlight.
-- Spellbooks will attract the attention of those who seek the arcane power within, and it is considered dangerous to display them openly.
+### Livres de sorts
 
-### Casting Spells
+- Un **livre de sorts** contient un seul sort et occupe un emplacement. Ces livres sont difficiles à copier ou à fabriquer. On les récupère notamment dans des tombeaux, des donjons ou des manoirs.
+- Les livres de sorts ont parfois des propriétés ou des contraintes inhabituelles. Certains dégagent une odeur nauséabonde ou surnaturelle quand on les ouvre, d’autres sont doués d’intelligence ou ne sont lisibles qu’à la lumière de la lune.
+- Les livres de sorts attirent l’attention de ceux qui convoitent le pouvoir qu’ils renferment. Les montrer ouvertement est considéré comme dangereux.
 
-- Anyone can cast a spell by holding a Spellbook in both hands and reading its contents aloud. They must then add a **Fatigue** to inventory. 
-- Given time and safety, PCs can _enhance_ a spell's impact (e.g., affecting multiple targets, increasing its power, etc.) without any additional cost. 
-- If the PC is _deprived_ or in danger (such as during combat), the Warden may require a PC to make a WIL save to avoid any ill-effects from casting the spell. Consequences of failure are on par with the intended effect and may result in added **Fatigue**, the destruction of the Spellbook, injury, and even death.
+### Lancer un sort
 
-### Scrolls
+- N’importe qui peut lancer un sort en tenant un livre de sorts à deux mains et en lisant son contenu à voix haute. Le lanceur ajoute ensuite une **fatigue** à son inventaire.
+- S’ils ont du temps et sont en sécurité, les PJ peuvent _renforcer_ l’effet d’un sort, par exemple en touchant plusieurs cibles ou en augmentant sa puissance, sans coût supplémentaire.
+- Si le PJ est _épuisé_ ou en danger, par exemple en plein combat, le Gardien peut lui demander une sauvegarde de VOL. pour éviter les effets indésirables du sort. Les conséquences d’un échec sont à la mesure de l’effet recherché. Elles peuvent aller d’une **fatigue** supplémentaire à la destruction du livre de sorts, à une blessure ou même à la mort.
 
-**Scrolls** are similar to Spellbooks, however:
+### Parchemins
 
-- They are _petty_.
-- They do not cause **Fatigue**.
-- They disappear after one use.
+Les **parchemins** fonctionnent comme les livres de sorts, avec trois particularités.
 
-### Relics
+- Ce sont de _petits objets_.
+- Ils ne causent pas de **fatigue**.
+- Ils disparaissent après une utilisation.
 
-**Relics** are items imbued with a magical spell or power. They do not cause Fatigue. Relics usually have limited use, as well as a **Recharge** condition.
+### Reliques
+
+Les **reliques** sont des objets imprégnés d’un sort ou d’un pouvoir magique. Elles ne causent pas de fatigue. Elles ont généralement un nombre limité d’utilisations ainsi qu’une condition de **recharge**.
