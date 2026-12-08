@@ -142,21 +142,21 @@ Si des dégâts font tomber les PC d’un PJ à exactement 0, consultez la table
 
 ## Magie
 
-### Livres de sorts
+### Grimoires
 
-- Un **livre de sorts** contient un seul sort et occupe un emplacement. Ces livres sont difficiles à copier ou à fabriquer. On les récupère notamment dans des tombeaux, des donjons ou des manoirs.
-- Les livres de sorts ont parfois des propriétés ou des contraintes inhabituelles. Certains dégagent une odeur nauséabonde ou surnaturelle quand on les ouvre, d’autres sont doués d’intelligence ou ne sont lisibles qu’à la lumière de la lune.
-- Les livres de sorts attirent l’attention de ceux qui convoitent le pouvoir qu’ils renferment. Les montrer ouvertement est considéré comme dangereux.
+- Un **grimoire** contient un seul sort et occupe un emplacement. Ces grimoires sont difficiles à copier ou à fabriquer. On les récupère notamment dans des tombeaux, des donjons ou des manoirs.
+- Les grimoires ont parfois des propriétés ou des contraintes inhabituelles. Certains dégagent une odeur nauséabonde ou surnaturelle quand on les ouvre, d’autres sont doués d’intelligence ou ne sont lisibles qu’à la lumière de la lune.
+- Les grimoires attirent l’attention de ceux qui convoitent le pouvoir qu’ils renferment. Les montrer ouvertement est considéré comme dangereux.
 
 ### Lancer un sort
 
-- N’importe qui peut lancer un sort en tenant un livre de sorts à deux mains et en lisant son contenu à voix haute. Le lanceur ajoute ensuite une **fatigue** à son inventaire.
+- N’importe qui peut lancer un sort en tenant un grimoire à deux mains et en lisant son contenu à voix haute. Le lanceur ajoute ensuite une **fatigue** à son inventaire.
 - S’ils ont du temps et sont en sécurité, les PJ peuvent _renforcer_ l’effet d’un sort, par exemple en touchant plusieurs cibles ou en augmentant sa puissance, sans coût supplémentaire.
-- Si le PJ est _épuisé_ ou en danger, par exemple en plein combat, le Gardien peut lui demander une sauvegarde de VOL. pour éviter les effets indésirables du sort. Les conséquences d’un échec sont à la mesure de l’effet recherché. Elles peuvent aller d’une **fatigue** supplémentaire à la destruction du livre de sorts, à une blessure ou même à la mort.
+- Si le PJ est _épuisé_ ou en danger, par exemple en plein combat, le Gardien peut lui demander une sauvegarde de VOL. pour éviter les effets indésirables du sort. Les conséquences d’un échec sont à la mesure de l’effet recherché. Elles peuvent aller d’une **fatigue** supplémentaire à la destruction du grimoire, à une blessure ou même à la mort.
 
 ### Parchemins
 
-Les **parchemins** fonctionnent comme les livres de sorts, avec trois particularités.
+Les **parchemins** fonctionnent comme les grimoires, avec trois particularités.
 
 - Ce sont de _petits objets_.
 - Ils ne causent pas de **fatigue**.
