@@ -121,6 +121,21 @@ Source des termes : `second-edition/players-guide/` (commit `6cec052`).
 | Research / Training / Strengthening Ties | Recherche / Entraînement / Renforcer les attaches | | |
 | expedition | expédition | | |
 
+## Principes (lot 1, proposés)
+
+Titres de `overview-and-principles.md`, ajoutés au lot 1. Propositions, à valider.
+
+| Anglais | Proposition | Alternatives | Note |
+|---|---|---|---|
+| Overview & Principles | Présentation et principes | Vue d'ensemble et principes | |
+| Neutrality / Death / Player Choice / Shared Objectives | Neutralité / Mort / Choix des joueurs / Objectifs communs | | |
+| Agency | Autonomie **(?)** | Initiative, Libre arbitre, Agentivité | « Agentivité » est le terme savant mais peu lisible. |
+| Teamwork / Talking / Caution / Planning / Ambition | Esprit d'équipe / Dialogue / Prudence / Planification / Ambition | Coopération, Discussion | |
+| Information / Difficulty / Preparation / Danger / Choice | Information / Difficulté / Préparation / Danger / Choix | | « Planning » (joueurs) et « Preparation » (Gardien) restent distincts. |
+| Narrative Focus | Accent sur le récit **(?)** | Le récit avant tout, Place au récit | Évite l'écho avec « Priorité à la fiction ». |
+| Treasure | Trésor | | Majuscule quand l'anglais en met (terme de règle). |
+| strange folk | habitants étranges | êtres étranges, gens étranges | Formulation, pas un terme fixe. |
+
 ## Noms propres (non traduits)
 
 Cairn, Vald. À trancher : « The Wood » → « le Bois » et « The Roots » → « les Racines » (proposés), noms des historiques.
